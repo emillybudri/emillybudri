@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 248" width="1000" height="248" role="img" aria-label="Lei de UX do dia 30.11.2026: CHUNKING. Quebrar informação em blocos curtos multiplica o quanto a memória segura. Telefone, cartão e CPF existem em pedaços exatamente por isso."><defs><clipPath id="budri-componente"><rect width="1000" height="248"/></clipPath><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 248" width="1000" height="248" role="img" aria-label="Lei de UX do dia 02.12.2026: LEI DA SIMILARIDADE. Elementos parecidos são lidos como um conjunto, mesmo espalhados pela tela. Cor, forma e tamanho agrupam sem precisar de moldura nem de rótulo."><defs><clipPath id="budri-componente"><rect width="1000" height="248"/></clipPath><style>
       .marca-move{animation:marca-move 15s ease-in-out infinite}
       .marca-pulse{animation:marca-pulse 4s ease-in-out infinite}
       @keyframes marca-move{0%,100%{transform:translate(0,0)}50%{transform:translate(9px,-8px)}}
@@ -51,21 +51,18 @@
     <g font-family="Segoe UI, Arial, sans-serif">
       <g class="sobe">
         <circle class="vivo" cx="45" cy="44" r="4.5" fill="#4ade80"/>
-        <text x="59" y="48" font-size="10.5" letter-spacing="3" fill="#c084fc">LEI DE UX DO DIA &#183; 30.11.2026</text>
+        <text x="59" y="48" font-size="10.5" letter-spacing="3" fill="#c084fc">LEI DE UX DO DIA &#183; 02.12.2026</text>
       </g>
-      <text class="sobe s2" x="38" y="104" font-size="30" font-weight="700" letter-spacing="1.2" fill="#faf8ff">CHUNKING</text>
+      <text class="sobe s2" x="38" y="104" font-size="30" font-weight="700" letter-spacing="1.2" fill="#faf8ff">LEI DA SIMILARIDADE</text>
       <rect class="sobe s3" x="40" y="118" width="80" height="4" rx="2" fill="url(#lRegua)"/>
-      <g class="sobe s3"><text x="40" y="146" font-size="12.5" fill="#c4bdcf">Quebrar informação em blocos curtos multiplica o quanto</text><text x="40" y="167" font-size="12.5" fill="#c4bdcf">a memória segura. Telefone, cartão e CPF existem em</text><text x="40" y="188" font-size="12.5" fill="#c4bdcf">pedaços exatamente por isso.</text></g>
+      <g class="sobe s3"><text x="40" y="146" font-size="12.5" fill="#c4bdcf">Elementos parecidos são lidos como um conjunto, mesmo</text><text x="40" y="167" font-size="12.5" fill="#c4bdcf">espalhados pela tela. Cor, forma e tamanho agrupam</text><text x="40" y="188" font-size="12.5" fill="#c4bdcf">sem precisar de moldura nem de rótulo.</text></g>
       <text class="sobe s4" x="40" y="216" font-size="9" letter-spacing="1.4" fill="#aaa0b7" font-family="SFMono-Regular, Consolas, Menlo, monospace">ATUALIZADA AUTOMATICAMENTE TODA MADRUGADA &#183; UMA LEI DIFERENTE POR DIA</text>
 
       <g class="sobe s4">
         <rect x="600" y="32" width="360" height="166" rx="20" fill="#131017" stroke="#39264d" stroke-width="1.6"/>
         <g clip-path="url(#lQuadro)"><g transform="translate(600,32)">
-  <text x="180" y="52" font-size="20" letter-spacing="3" text-anchor="middle" fill="#c4bdcf" font-family="SFMono-Regular, Consolas, monospace">11987654321</text>
-  <text x="180" y="74" font-size="9" letter-spacing="1.4" text-anchor="middle" fill="#c4bdcf">ILEGÍVEL</text>
-  <g class="seta"><path d="M150 96 H210 m-8 -6 l8 6 -8 6" fill="none" stroke="#f472b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <text x="180" y="132" font-size="20" letter-spacing="3" text-anchor="middle" fill="#c084fc" font-family="SFMono-Regular, Consolas, monospace">11 98765-4321</text>
-  <text x="180" y="158" font-size="9" letter-spacing="1.4" text-anchor="middle" fill="#c4bdcf">O MESMO NÚMERO, EM PEDAÇOS QUE A CABEÇA SEGURA</text>
+  <circle cx="62" cy="46" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="110" cy="46" r="9" fill="#c084fc" fill-opacity="1"/><circle cx="158" cy="46" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="206" cy="46" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="254" cy="46" r="9" fill="#c084fc" fill-opacity="1"/><circle cx="302" cy="46" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="62" cy="76" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="110" cy="76" r="9" fill="#c084fc" fill-opacity="1"/><circle cx="158" cy="76" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="206" cy="76" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="254" cy="76" r="9" fill="#c084fc" fill-opacity="1"/><circle cx="302" cy="76" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="62" cy="106" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="110" cy="106" r="9" fill="#c084fc" fill-opacity="1"/><circle cx="158" cy="106" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="206" cy="106" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="254" cy="106" r="9" fill="#c084fc" fill-opacity="1"/><circle cx="302" cy="106" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="62" cy="136" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="110" cy="136" r="9" fill="#c084fc" fill-opacity="1"/><circle cx="158" cy="136" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="206" cy="136" r="9" fill="#c4bdcf" fill-opacity="0.3"/><circle cx="254" cy="136" r="9" fill="#c084fc" fill-opacity="1"/><circle cx="302" cy="136" r="9" fill="#c4bdcf" fill-opacity="0.3"/>
+  <text x="180" y="156" font-size="9" letter-spacing="1.4" text-anchor="middle" fill="#c4bdcf">A COR AGRUPA EM COLUNAS, SEM UMA LINHA SEQUER</text>
 </g></g>
       </g>
     </g>
